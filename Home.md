@@ -1,1 +1,2 @@
-Welcome to the rocnikovy-projekt wiki!
+This project is about...
+
