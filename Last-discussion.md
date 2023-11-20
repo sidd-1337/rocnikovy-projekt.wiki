@@ -55,4 +55,37 @@ Check the DB, if not there:
 response = requests.get(f'https://wsstag.osu.cz/ws/services/rest2/rozvrhy/getRozvrhoveAkce?zkrPredm={zkratka}&pracoviste={katedra}&rokVarianty={year}&outputFormat=JSON')
 saves into TempSubjects returns json to frontend
 
+---------------------------------------------------------------
+****Backend Steps:
+Create MongoDB Databases:
 
+Create the "Programmes" database.
+Create the "TempSubjects" database.
+Create the "TempTimetable" database.
+Fetch Data and Populate "Programmes" Database:
+
+Fetch data from the STAG API for each faculty and year using requests.get.
+Insert the obtained JSON data into the "Programmes" database.
+Handle Requests from Frontend:
+
+Set up endpoints in your Spring Boot application to handle requests from the frontend.
+Define an endpoint to receive the initial data when the student clicks "confirm."
+Check "TempTimetable" Database:
+
+When receiving a request, check the "TempTimetable" database.
+If data is found, send the JSON file from the database to the frontend.
+Retrieve and Store Timetable Data:
+
+If data is not found in "TempTimetable," fetch data for each subject using the appropriate API.
+Store the obtained data in the "TempTimetable" database.
+Filter Timetable Data:
+
+Retrieve the timetable of subjects based on the selected grade and semester.
+Filter the data based on doporucenyRocnik and doporucenySemester.
+Send the filtered data to the frontend.
+Handle Separate Subjects - TempSubjects:
+
+Check the "TempSubjects" database for the subject.
+If not found, fetch data from the STAG API for the specific subject.
+Save the obtained data into the "TempSubjects" database.
+Return the JSON data to the frontend.
