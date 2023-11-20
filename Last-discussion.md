@@ -10,6 +10,7 @@ requests.get(f'https://wsstag.osu.cz/ws/services/rest2/programy/getOboryQRAMInfo
 
 Faculty can be this ["FAU","FFI","FPD","FPR","FSS","FZS"] and year is a constant "2023/2024"
 that's it. 
+
 ---------------------------------
 Create a database _TempSubjects_
 For separate subjects:
