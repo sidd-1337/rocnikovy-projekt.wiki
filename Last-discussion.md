@@ -56,7 +56,7 @@ response = requests.get(f'https://wsstag.osu.cz/ws/services/rest2/rozvrhy/getRoz
 saves into TempSubjects returns json to frontend
 
 ---------------------------------------------------------------
-****Backend Steps:
+* Backend Steps:
 Create MongoDB Databases:
 
 Create the "Programmes" database.
