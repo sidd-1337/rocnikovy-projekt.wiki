@@ -1,7 +1,7 @@
 podle budov ne podle fakult (barvy v rozvrhu) 
 legenda v rozvrhu napravo nahoru (barvy…)
 
-**Backend - Frontend discussion **
+**Backend - Frontend discussion ** /
 First I need to create a database in MongoDB called - _Programmes_. 
 I need to fill the database Programmes with JSON files, in order to do that I call 
 requests.get(f'https://wsstag.osu.cz/ws/services/rest2/programy/getOboryQRAMInfo?outputFormat=JSON&fakulta={faculty}&rok={year}&pouzePlatne=true')
