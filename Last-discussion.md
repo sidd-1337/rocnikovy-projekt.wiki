@@ -1,7 +1,7 @@
 podle budov ne podle fakult (barvy v rozvrhu) 
 legenda v rozvrhu napravo nahoru (barvy…)
 
-**Backend - Frontend discussion **
+*Backend - Frontend discussion *
 
 
 First I need to create a database in MongoDB called - _Programmes_. 
