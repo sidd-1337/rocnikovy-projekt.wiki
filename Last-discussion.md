@@ -54,6 +54,9 @@ response = requests.get(f'https://wsstag.osu.cz/ws/services/rest2/rozvrhy/getRoz
 saves into TempSubjects returns json to frontend
 
 ---------------------------------------------------------------
+For all temporary data we need to add a timestamp Date Created.
+---------------------------------------------------------------
+
 * Backend Steps:
 Create MongoDB Databases:
 
