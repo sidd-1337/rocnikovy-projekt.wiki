@@ -57,5 +57,8 @@ saves into TempSubjects returns json to frontend
 For all temporary data we need to add a timestamp Date Created.
 ---------------------------------------------------------------
 * Endpoints
-let us create endpoints for frontend, lets start with this.. first, frontend will give me information about these attributes: faculty, type of study, form of study, grade, school year, programme, I will get the data and browse the mongoDB database Programmes and when all the attributes match with the json file I will get the oborId and with the obor Id I search My Subjects database, when it is there I return all the Json files to frontend, when not I call stag and fill in the database and return the data to frontend
-
+Let us create endpoints for frontend, lets start with this.. first, frontend will give me information about these attributes: faculty, type of study, form of study, grade, school year, programme, I will get the data and browse the mongoDB database Programmes and when all the attributes match with the json file I will get the oborId and with the obor Id I search My Subjects database, when it is there I return all the Json files to frontend, when not I call stag and fill in the database and return the data to frontend
+1) Frontend -> faculty, type of study, form of study, grade, school year and backend -> programme
+2) Frontend -> faculty, type of study, form of study, grade, school year, programme -> backend finds oborId, returns -> schedule.
+If oborId not in mongoDB Subjects call STAG, if yes return JSON (filter to doporucenyRocnik)
+3) Subjects.
