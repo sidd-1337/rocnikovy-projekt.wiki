@@ -31,7 +31,7 @@ Programme we know the faculty and the type and the year (the Programmmes databas
 
 The student then clicks on confirm and the data will be sent to backend.
 
-Create a new database _TempTimetable_ which will store data temporarily.
+Create a new database Subjects which will store subjects for a certain programmes.
 Frontend sends requests to the backend, when it sends a particular request to get data, I first check the mongoDB TempTimetable. If it already has the data, I send the JSON file from mongoDB, 
 if not:
 
@@ -56,37 +56,6 @@ saves into TempSubjects returns json to frontend
 ---------------------------------------------------------------
 For all temporary data we need to add a timestamp Date Created.
 ---------------------------------------------------------------
+* Endpoints
+let us create endpoints for frontend, lets start with this.. first, frontend will give me information about these attributes: faculty, type of study, form of study, grade, school year, programme, I will get the data and browse the mongoDB database Programmes and when all the attributes match with the json file I will get the oborId and with the obor Id I search My Subjects database, when it is there I return all the Json files to frontend, when not I call stag and fill in the database and return the data to frontend
 
-* Backend Steps:
-Create MongoDB Databases:
-
-Create the "Programmes" database.
-Create the "TempSubjects" database.
-Create the "TempTimetable" database.
-Fetch Data and Populate "Programmes" Database:
-
-Fetch data from the STAG API for each faculty and year using requests.get.
-Insert the obtained JSON data into the "Programmes" database.
-Handle Requests from Frontend:
-
-Set up endpoints in your Spring Boot application to handle requests from the frontend.
-Define an endpoint to receive the initial data when the student clicks "confirm."
-Check "TempTimetable" Database:
-
-When receiving a request, check the "TempTimetable" database.
-If data is found, send the JSON file from the database to the frontend.
-Retrieve and Store Timetable Data:
-
-If data is not found in "TempTimetable," fetch data for each subject using the appropriate API.
-Store the obtained data in the "TempTimetable" database.
-Filter Timetable Data:
-
-Retrieve the timetable of subjects based on the selected grade and semester.
-Filter the data based on doporucenyRocnik and doporucenySemester.
-Send the filtered data to the frontend.
-Handle Separate Subjects - TempSubjects:
-
-Check the "TempSubjects" database for the subject.
-If not found, fetch data from the STAG API for the specific subject.
-Save the obtained data into the "TempSubjects" database.
-Return the JSON data to the frontend.
