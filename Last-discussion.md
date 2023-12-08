@@ -67,3 +67,16 @@ Let us create endpoints for frontend, lets start with this.. first, frontend wil
 2) Frontend -> faculty, type of study, form of study, grade, school year, programme -> backend finds oborId, returns -> schedule.
 If oborId not in mongoDB Subjects call STAG, if yes return JSON (filter to doporucenyRocnik)
 3) Subjects.
+
+
+Second endpoint, it will work like this: from Frontend I will get this information nazevCZ, fakultaOboru, typ, forma. First I need to get oborId from my database  Programmes (when all atributes nazevCZ, fakultaOboru, typ, forma match), then I will ask if there is any item in database Subjects with oborId that maches, 1) if not, I will call this    public CommandLineRunner run(SubjectsService subjectsService) {
+        return args -> {
+            // Call fetchDataAndSave with the desired parameters
+            subjectsService.fetchDataAndSave(oborId, semester);
+        }; the function is implemented, it works, semester will be static "LS" then for each item in the database Subjects where oborId = oborId, I will get zkratka and katedra attributes, then I will call for each this   /*@Bean
+    public CommandLineRunner run(TempSubjectsService tempSubjectsService) {
+        return args -> {
+            // Call fetchDataAndSave with the desired parameters
+            tempSubjectsService.fetchDataAndSave(katedra, zkratka);
+        };
+    //} I will then return all the files
