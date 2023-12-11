@@ -13,3 +13,5 @@ STAG load
 
 Subject load
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/5786a7f6-c86f-48b5-8c5f-5b094ebff60f)
+
+Every semester the database Programmes is refilled. In the temp database the items bear timestamps, we can set when to update the data)
