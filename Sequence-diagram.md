@@ -10,3 +10,6 @@ Dropdown Programmes
 
 STAG load
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/0e9f4be2-2503-431f-81b2-ff1f2d7f4c05)
+
+Subject load
+![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/5786a7f6-c86f-48b5-8c5f-5b094ebff60f)
