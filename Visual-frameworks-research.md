@@ -2,12 +2,12 @@ When it comes to designing a timetable maker in React, there are several popular
 
 So I was looking for the best fitting visual CSS frameworks for our timetable project that is in React and this is what I found.
 
-There were many options:
+There were many options:\
 Material-UI, Ant Design, Semantic UI React, BlueprintJS, React-Bootstrap, Evergreen, Chakra UI
 
 After a thorough inspection of all the named frameworks, we decided that we would most likely use **React-Bootstrap**.
 
-React-Bootstrap 
+React-Bootstrap\
 Pros:
 * Extensive component library: Offers a large set of UI elements ranging from buttons to interactive form elements.
 * Highly responsive: It is designed to be highly responsive and provides several built-in methods for various device dimensions.
