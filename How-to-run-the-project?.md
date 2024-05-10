@@ -12,8 +12,8 @@ Do the following steps twice for each of these links:
 
 > Pass the link into "URL" and set the "directory" to your own preference. Then click on "Clone"
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/7361eca0-515a-4be9-acc3-69ebae0f9f59)
-
-![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/61cfa3d7-4a39-44b6-9ad0-151af3892244)
 > Click on "Trust Project"
+![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/61cfa3d7-4a39-44b6-9ad0-151af3892244)
+> Click on "New window"
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/a7c168e5-7dfb-4d34-9413-7119a7ef72df)
-Click on "New window"
+
