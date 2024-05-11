@@ -33,6 +33,7 @@ Do the following steps twice for each of these links:
 > Wait for everything to load
 
 > Install all dependencies if asked
+
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/0013d99a-6b79-4eca-81d1-831a581a18c6)
 
 
