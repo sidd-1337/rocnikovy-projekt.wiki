@@ -1,6 +1,8 @@
 * We recommend using IntelliJ, if not installed, refer to https://www.jetbrains.com/idea/ there is a 30-day free trial
 > Click on Download according to your system
+
 > Then install, please check .groove and .java when asked
+
 > The proceed to clicking on this 
 ![Untitled2](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/2058d3e4-a714-487a-9903-89206fe7fc0f)
 
