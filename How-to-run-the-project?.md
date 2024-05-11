@@ -2,12 +2,19 @@
 > Click on Download according to your system
 > Then install, please check .groove and .java when asked
 > The proceed to clicking on this 
-> If git is not installed on your PC click on this
+![Untitled2](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/2058d3e4-a714-487a-9903-89206fe7fc0f)
+
+> If git is not installed on your PC click on "Download and install"
+![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/8a04ad50-366a-4955-8449-48f0c72b658a)
+
 * Clone the two repositories
+(
 > In IntelliJ click on "Main menu"
 ![Untitled](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/a229cfab-008a-40f9-a2e1-ad367630dd3e)
 > Then click on "File -> New -> Project from Version Control"
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/b51fb7bc-2e03-47cd-82b7-407b0293c683)
+)
+
 Do the following steps twice for each of these links:
 
 > Backend: https://github.com/sidd-1337/rocnikovy-projekt
@@ -22,5 +29,19 @@ Do the following steps twice for each of these links:
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/a7c168e5-7dfb-4d34-9413-7119a7ef72df)
 
 > Wait for everything to load
+
+> Install all dependencies if asked
+![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/0013d99a-6b79-4eca-81d1-831a581a18c6)
+
+
 > You can run the backend
+![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/b96bd137-665c-4de9-b09b-0808898086cf)
+
+
 > For frontend you need to install node.js https://nodejs.org/en 
+
+> Restart your PC 
+
+> Run the frontend clicking on "npm start" in the README file
+![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/9e8d85ed-db5a-4676-89c8-724720b8fdb8)
+
