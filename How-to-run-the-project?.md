@@ -41,7 +41,7 @@ Do the following steps twice for each of these links:
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/b96bd137-665c-4de9-b09b-0808898086cf)
 
 
-> For frontend you need to install node.js https://nodejs.org/en 
+> For frontend you need to install node.js https://nodejs.org/en (recommended v20.13.1)
 
 > Restart your PC 
 
