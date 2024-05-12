@@ -63,14 +63,14 @@ Either continue in the previous window or:
 > You can run the backend
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/b96bd137-665c-4de9-b09b-0808898086cf)
 
-> We recommend deleting (commenting) this code to prevent duplicities for next runs
+> We recommend deleting (commenting out) this code in Backend1Application.java to prevent duplicities for next runs
 ![14comment](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/2e2e75e9-69ad-4e29-bc49-645a771a5ea0)
 
-> For frontend you need to install node.js https://nodejs.org/en (recommended v20.13.1)
+* For frontend you need to install node.js https://nodejs.org/en (recommended v20.13.1)
 
 > Restart your PC 
 
 > Run the frontend clicking on "npm start" in the README file
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/9e8d85ed-db5a-4676-89c8-724720b8fdb8)
 
-> Run backend and frontend (main branch)
+*  Run backend and frontend (main branch)
