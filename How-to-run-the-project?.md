@@ -38,9 +38,22 @@ Do the following steps twice for each of these links:
 
 > For backend you need to install mongodb https://www.mongodb.com/try/download/community (recommended v.7.0.9) and MongoDBCompass (recommended v.1.43.0)
 
+> Install by defaul, click on Complete
+![10mongodb](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/fd87069d-f395-483c-9bda-911b1d3e7381)
+
+> Install MongoDBCompass
+![11mongod](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/c34b91ae-9eb8-4375-8136-683894c282f8)
+
+> Click on connect 
+![16mongoCompass](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/63584fe6-3f9e-4807-8558-157ec60d76ba)
+
 > You can run the backend
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/b96bd137-665c-4de9-b09b-0808898086cf)
 
+> We recommend deleting (commenting) this code to prevent duplicities for next runs
+![14comment](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/2e2e75e9-69ad-4e29-bc49-645a771a5ea0)
+
+> Restart your PC 
 
 > For frontend you need to install node.js https://nodejs.org/en (recommended v20.13.1)
 
@@ -49,3 +62,4 @@ Do the following steps twice for each of these links:
 > Run the frontend clicking on "npm start" in the README file
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/9e8d85ed-db5a-4676-89c8-724720b8fdb8)
 
+> Run backend and frontend
