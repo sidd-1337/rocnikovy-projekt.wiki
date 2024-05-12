@@ -2,8 +2,7 @@
 ***
 For running backend and frontend it is necessary to install:
 * node.js https://nodejs.org/en (recommended v20.13.1) 
-* mongodb https://www.mongodb.com/try/download/community (recommended v.7.0.9)
-* MongoDBCompass (recommended v.1.43.0)
+* mongodb https://www.mongodb.com/try/download/community (recommended v.7.0.9) and MongoDBCompass (recommended v.1.43.0)
 
 ***
 
