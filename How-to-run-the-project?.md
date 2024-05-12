@@ -14,21 +14,24 @@ For running backend and frontend it is necessary to install node.js https://node
 ![Untitled2](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/2058d3e4-a714-487a-9903-89206fe7fc0f)
 
 > If git is not installed on your PC click on "Download and install"
-![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/8a04ad50-366a-4955-8449-48f0c72b658a)
+![downandinstall](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/4ea17794-9e7e-4307-a1bb-49f73e30b63d)
 
-* Clone the two repositories
-(
+
+* Then clone the two repositories 
+
+Backend: https://github.com/sidd-1337/rocnikovy-projekt
+
+Frontend: https://github.com/sidd-1337/timetabemakertest
+
+Either continue in the previous window or:
+
 > In IntelliJ click on "Main menu"
 ![Untitled](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/a229cfab-008a-40f9-a2e1-ad367630dd3e)
 > Then click on "File -> New -> Project from Version Control"
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/b51fb7bc-2e03-47cd-82b7-407b0293c683)
-)
 
-Do the following steps twice for each of these links:
 
-> Backend: https://github.com/sidd-1337/rocnikovy-projekt
 
-> Frontend: https://github.com/sidd-1337/timetabemakertest
 
 > Pass the link into "URL" and set the "directory" to your own preference. Then click on "Clone"
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/7361eca0-515a-4be9-acc3-69ebae0f9f59)
@@ -43,7 +46,7 @@ Do the following steps twice for each of these links:
 
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/0013d99a-6b79-4eca-81d1-831a581a18c6)
 
-> For backend you need to install mongodb https://www.mongodb.com/try/download/community (recommended v.7.0.9) and MongoDBCompass (recommended v.1.43.0)
+*  For backend you need to install mongodb https://www.mongodb.com/try/download/community (recommended v.7.0.9) and MongoDBCompass (recommended v.1.43.0)
 
 > Install by defaul, click on Complete
 ![10mongodb](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/fd87069d-f395-483c-9bda-911b1d3e7381)
@@ -51,7 +54,7 @@ Do the following steps twice for each of these links:
 > Install MongoDBCompass
 ![11mongod](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/c34b91ae-9eb8-4375-8136-683894c282f8)
 
-> Click on connect 
+> Open MongoDBCompass and click on "Connect" 
 ![16mongoCompass](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/63584fe6-3f9e-4807-8558-157ec60d76ba)
 
 > You can run the backend
@@ -59,8 +62,6 @@ Do the following steps twice for each of these links:
 
 > We recommend deleting (commenting) this code to prevent duplicities for next runs
 ![14comment](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/2e2e75e9-69ad-4e29-bc49-645a771a5ea0)
-
-> Restart your PC 
 
 > For frontend you need to install node.js https://nodejs.org/en (recommended v20.13.1)
 
