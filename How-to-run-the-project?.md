@@ -56,7 +56,7 @@ Either continue in the previous window or:
 
 > Install MongoDBCompass
 
-![11mongod](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/c34b91ae-9eb8-4375-8136-683894c282f8)
+![Untitledddd](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/c5da25cf-2df5-4663-888c-f76e48b0584f)
 
 > Open MongoDBCompass and click on "Connect" 
 ![16mongoCompass](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/63584fe6-3f9e-4807-8558-157ec60d76ba)
