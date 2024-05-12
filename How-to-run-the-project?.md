@@ -49,7 +49,7 @@ Either continue in the previous window or:
 
 *  For backend you need to install mongodb https://www.mongodb.com/try/download/community (recommended v.7.0.9) and MongoDBCompass (recommended v.1.43.0)
 
-> Install by defaul, click on Complete
+> Install by defaul, click on "Complete"
 
 ![10mongodb](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/fd87069d-f395-483c-9bda-911b1d3e7381)
 
