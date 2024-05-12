@@ -62,4 +62,4 @@ Do the following steps twice for each of these links:
 > Run the frontend clicking on "npm start" in the README file
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/9e8d85ed-db5a-4676-89c8-724720b8fdb8)
 
-> Run backend and frontend
+> Run backend and frontend (main branch)
