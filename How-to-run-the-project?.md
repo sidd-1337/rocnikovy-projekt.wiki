@@ -36,7 +36,7 @@ Do the following steps twice for each of these links:
 
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/0013d99a-6b79-4eca-81d1-831a581a18c6)
 
-> For backend you need to install mongodb https://www.mongodb.com/try/download/community (recommended v.7.0.9)
+> For backend you need to install mongodb https://www.mongodb.com/try/download/community (recommended v.7.0.9) and MongoDBCompass (recommended v.1.43.0)
 
 > You can run the backend
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/b96bd137-665c-4de9-b09b-0808898086cf)
