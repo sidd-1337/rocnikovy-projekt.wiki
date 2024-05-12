@@ -44,8 +44,7 @@ Either continue in the previous window or:
 
 > Wait for everything to load
 
-> Install all dependencies if asked
-
+> Install all dependencies if asked "run npm install"
 ![image](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/0013d99a-6b79-4eca-81d1-831a581a18c6)
 
 *  For backend you need to install mongodb https://www.mongodb.com/try/download/community (recommended v.7.0.9) and MongoDBCompass (recommended v.1.43.0)
