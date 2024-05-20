@@ -1,5 +1,3 @@
-Sure, here’s a more polished and professional version of your GitHub wiki page, focusing on style rather than the text itself.
-
 ---
 
 ### Installation Requirements
