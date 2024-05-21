@@ -119,7 +119,7 @@ If you encounter issues running the backend:
    
    ![Run Backend](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/b96bd137-665c-4de9-b09b-0808898086cf)
 
-9. To prevent duplications, comment out the code in `Backend1Application.java`:
+9. To prevent duplications, comment out the code in `Backend1Application.java` (after first run):
    
    ![Comment Code](https://github.com/sidd-1337/rocnikovy-projekt/assets/91762667/2e2e75e9-69ad-4e29-bc49-645a771a5ea0)
 
