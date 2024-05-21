@@ -1,5 +1,3 @@
----
-
 ### Installation Requirements
 
 To run the backend and frontend (main branches), you need to install:
